@@ -2,7 +2,7 @@
   const list = document.querySelector('.news-list');
   if (!list) return;
 
-  const visibleItems = Array.from(list.children).slice(0, 2);
+  const visibleItems = Array.from(list.children).slice(0, 3);
   const updateHeight = () => {
     const height = visibleItems.reduce(
       (total, item) => total + item.getBoundingClientRect().height,

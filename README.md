@@ -17,7 +17,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 - **Home**：照片、个人简介、联系方式、博士后及工业界求职信息、News、访客区。没有 Research 项目列表和 Blog 摘要。
 - **Research**：三条研究方向、Google Scholar、维护日期及三个 Selected projects：ASGO、Manifold Constraints、Learning Rate Warmup。三项均有配图；ASGO 与 Warmup 可打开原图，Manifold 可打开完整 Poster PDF。
 - **Activities**：Invited Talks and Presentations、Paper Reviewer 两个栏目；报告按时间倒序排列。
-- **Blog**：文章目录，已收录 MACRO 的五章交互文章 *Demystifying Manifold Constraints in LLM Pre-training*。Research 中的对应项目也提供 Blog 入口。
+- **Blog**：文章目录，已收录 BATH 的外部博客链接和 MACRO 的五章交互文章 *Demystifying Manifold Constraints in LLM Pre-training*。Research 中的对应项目也提供 Blog 入口。
 - **CV**：直接打开 `KangAn_CV_1page.pdf`。
 
 News 仅在主页出现。旧 `news.html` 自动跳到首页的 News 区域，不再提供独立内容或侧栏入口。
@@ -52,7 +52,7 @@ News 仅在主页出现。旧 `news.html` 自动跳到首页的 News 区域，�
 
 ## 已填的真实信息
 
-姓名 Kang An（安康）、Rice University 博士生身份、研究简介、Email、GitHub、Google Scholar、LinkedIn 均来自你的明确说明或 `KangAn_CV_1page.pdf`。首页简介和五条 News 已按你提供的内容填好，并修改英文拼写与语法。简介包含导师 Shiqian Ma、合作导师 Donald Goldfarb 的主页链接，以及博士后、工业界全职和实习求职信息。News 按 2026 年 11 月 4 日、10 月 31 日、9 月 29 日、9 月 9 日、8 月 23 日倒序排列。最新两条是 NeurIPS 2026 Top Reviewer 及 Atlanta 参会消息，以及第一作者论文获 SISC 接收的消息。论文标题已链接到你提供的 arXiv PDF。Jiaxiang Li 的主页已链接。
+姓名 Kang An（安康）、Rice University 博士生身份、研究简介、Email、GitHub、Google Scholar、LinkedIn 均来自你的明确说明或 `KangAn_CV_1page.pdf`。简介包含导师 Shiqian Ma、合作导师 Donald Goldfarb 的主页链接，以及博士后、工业界全职和实习求职信息。首页按日期倒序显示 News。2026 年 12 月新增三条消息，分别介绍 BATH 博客、ICLR 2027 论文录用和 Modded-NanoGPT 速度纪录。Jiaxiang Li 的主页已链接。
 
 CV 最初使用 `/Users/evelyn/Documents/KangAn_CV_1page.pdf` 的副本。这次首页修改保留了你当前放在网站中的 PDF，没有改写、重新导出或覆盖它。以后更新简历，覆盖 `dist/assets/files/KangAn_CV_1page.pdf` 即可，各页链接保持有效。
 
@@ -62,7 +62,7 @@ CV 最初使用 `/Users/evelyn/Documents/KangAn_CV_1page.pdf` 的副本。这次
 
 ### 首页
 
-编辑 `dist/index.html` 中的 `.profile`。简介及求职信息位于 `.profile-bio`，照片位于 `.portrait`。更换同名照片后，同时更新图片的 `width`、`height` 和 `alt` 属性。News 位于 `#news` 下的 `.news-list`，新消息放在最上面；同时更新可见日期和 `<time datetime="YYYY-MM-DD">` 的机器可读日期。News 默认显示最新两条，向下滚动可查看旧消息。`dist/assets/js/news.js` 根据前两条消息的实际高度设置滚动区域，窗口宽度或文字高度变化时会自动调整。列表支持鼠标滚轮、触控和键盘滚动。打印时显示全部消息。
+编辑 `dist/index.html` 中的 `.profile`。简介及求职信息位于 `.profile-bio`，照片位于 `.portrait`。更换同名照片后，同时更新图片的 `width`、`height` 和 `alt` 属性。News 位于 `#news` 下的 `.news-list`，新消息放在最上面。同时更新可见日期和 `<time datetime="YYYY-MM-DD">` 的机器可读日期。News 默认显示最新三条，向下滚动可查看旧消息。`dist/assets/js/news.js` 根据前三条消息的实际高度设置滚动区域，窗口宽度或文字高度变化时会自动调整。列表支持鼠标滚轮、触控和键盘滚动。打印时显示全部消息。
 
 ### Research
 
